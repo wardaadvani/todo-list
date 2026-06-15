@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated To-Do List</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>✨ My Tasks</h1>
+            <p class="subtitle">Stay organized and productive</p>
+        </header>
+
+        <!-- Input Section -->
+        <div class="input-section">
+            <input 
+                type="text" 
+                id="taskInput" 
+                class="task-input" 
+                placeholder="Add a new task..."
+                autocomplete="off"
+            >
+            <button id="addBtn" class="add-btn">
+                <span>Add Task</span>
+            </button>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filter-section">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <!-- Task Counter -->
+        <div class="stats">
+            <span id="taskCount">0 tasks</span>
+            <span id="completedCount">0 completed</span>
+        </div>
+
+        <!-- Tasks List Container -->
+        <div class="tasks-container" id="tasksList">
+            <div class="empty-state">
+                <p>📝 No tasks yet. Add one to get started!</p>
+            </div>
+        </div>
+
+        <!-- Clear Completed Button -->
+        <button id="clearBtn" class="clear-btn">Clear Completed</button>
+    </div>
+
+    <script src="../javascript/script.js"></script>
+</body>
+</html>
